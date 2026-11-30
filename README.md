@@ -4,6 +4,9 @@
 
 [LinkedIn](https://www.linkedin.com/in/thnayem/) · [GitHub](https://github.com/thnayem)
 
+> **Portfolio publication note**  
+> I only recently started using GitHub to organize and publicly showcase selected parts of my work. I am documenting and publishing material from professional experience and technical learning accumulated over several years, so some repositories, files and commits may appear close together as I bring the documentation into one place. Their GitHub publication dates reflect when I documented or shared the material, not when the underlying work or experience began. The examples are selectively written, reviewed and sanitized for public sharing; they are not intended to represent a complete production environment or a claim that every example was newly implemented at the time of publication.
+
 ## Professional Resume
 
 [View / Download CV (PDF)](https://github.com/thnayem/thnayem/raw/refs/heads/main/Md_Tanvir_Hossain_CV.pdf)
