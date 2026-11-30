@@ -1,64 +1,62 @@
 # Md. Tanvir Hossain
 
-**Network & System Administrator | IT Infrastructure & Operations Lead | Enterprise Networking, Infrastructure Management & Service Delivery**
+**Network & System Administrator | Enterprise IT Infrastructure & Operations**
 
 [LinkedIn](https://www.linkedin.com/in/thnayem/) · [GitHub](https://github.com/thnayem)
 
-> **Portfolio publication note**  
-> I only recently started using GitHub to organize and publicly showcase selected parts of my work. I am documenting and publishing material from professional experience and technical learning accumulated over several years, so some repositories, files and commits may appear close together as I bring the documentation into one place. Their GitHub publication dates reflect when I documented or shared the material, not when the underlying work or experience began. The examples are selectively written, reviewed and sanitized for public sharing; they are not intended to represent a complete production environment or a claim that every example was newly implemented at the time of publication.
+> **Portfolio publication note**
+> I started using GitHub recently to organize and publicly showcase selected parts of work and technical learning accumulated over several years. Some repositories, files and commits may therefore appear close together as I bring the documentation into one place. GitHub publication dates show when material was documented or shared, not necessarily when the underlying work took place. Examples are selectively written, reviewed and sanitized for public sharing; they are not a complete production environment or a claim that every example was newly implemented at publication time.
 
 ## Professional Resume
 
 [View / Download CV (PDF)](https://github.com/thnayem/thnayem/raw/refs/heads/main/Md_Tanvir_Hossain_CV.pdf)
 
-A concise overview of my experience in enterprise IT infrastructure, network and systems administration, virtualization, security and IT operations. The CV is aligned with my professional experience and the technical work documented across these repositories.
+My experience covers enterprise IT infrastructure, network and systems administration, virtualization, security and IT operations. I have worked in network and system administration since March 2020, supporting enterprise and ISP environments through live operations, remote troubleshooting, maintenance, upgrades and day-to-day IT services.
 
-I have worked in network and system administration since March 2020, supporting enterprise and ISP environments. My work includes live network and server operations, remote troubleshooting, maintenance, upgrades and day-to-day IT services. This profile brings together selected notes, lab work and sanitized examples from that experience.
-
-## My repositories
+## Portfolio
 
 | Repository | What you will find |
 |---|---|
-| [Network Engineering](https://github.com/thnayem/network-engineering-portfolio) | Routing, switching, ISP/WAN, BGP, OSPF, GRE, VPN, connectivity and troubleshooting |
-| [System & Server Virtualization](https://github.com/thnayem/system-server-virtualization-portfolio) | Windows Server, Linux, RHEL, CentOS, VMware, storage, backup and administration scripts |
-| [Enterprise IT Operations](https://github.com/thnayem/enterprise-it-operations-portfolio) | Monitoring, telephony, CCTV, fiber, ERP support and IT service operations |
-| [Application & Web Projects (Personal Interest)](https://github.com/thnayem/app-web-design-development-deployment-portfolio) | Small application and website projects that I explore as a hobby in my spare time, not as my core professional expertise |
+| [Network Engineering](https://github.com/thnayem/network-engineering-portfolio) | Enterprise and ISP networking, routing, switching, BGP, OSPF, GRE, VPN, WAN connectivity and troubleshooting |
+| [System & Server Virtualization](https://github.com/thnayem/system-server-virtualization-portfolio) | Windows Server, Linux, VMware, storage, backup, virtualization and administration scripts |
+| [Enterprise IT Operations](https://github.com/thnayem/enterprise-it-operations-portfolio) | Monitoring, telephony, CCTV, fiber, ERP support, IT assets, service management and operational coordination |
+| [Application & Web Projects (Personal Interest)](https://github.com/thnayem/app-web-design-development-deployment-portfolio) | Small application and website projects explored as a hobby in my spare time, not my core professional specialization |
 
-**About my application and web projects:** My professional focus is network and system administration, IT infrastructure and operations. I work on application and web development separately as a personal interest and hobby. These projects are shared to document curiosity, experimentation and learning, not to present application or web development as my professional specialization.
+My professional focus is network and system administration, IT infrastructure and operations. Application and web development are personal-interest projects that I use to explore ideas and document learning; they are not presented as my professional specialization.
 
-## Technologies and areas
+## Technical Areas
 
 | Area | Technologies and topics |
 |---|---|
 | Networking | Cisco, MikroTik, Juniper, Huawei, Arista |
 | Routing and switching | BGP, OSPF, VLAN, STP/RSTP, MSTP, LACP, VRF, PBR |
-| WAN and connectivity | NTTN, GRE, IPsec, OSPF over GRE, multi-site and DC/DR connectivity |
+| WAN and connectivity | NTTN, GRE, IPsec, multi-site and DC/DR connectivity |
 | Network services | DHCP, DNS, NAT, VPN, QoS, ACL |
 | Operating systems | Windows Server, Ubuntu, RHEL 9, CentOS 8 |
 | Virtualization | VMware ESXi and virtual machine operations |
 | Monitoring | LibreNMS, Cacti and infrastructure monitoring |
 | Enterprise IT | IP telephony, CCTV/NVR, fiber, ERP, endpoint and hardware support |
-| Operations | Incidents, maintenance, change planning, backup, rollback, verification and runbooks |
+| Operations | Incident handling, maintenance, change planning, backup, rollback, verification and runbooks |
 | Coordination | Task planning, team coordination, vendor follow-up, SLA tracking and service updates |
 
-## Experience so far
+## Experience Highlights
 
 - 6+ years in network and system administration, infrastructure support and IT operations.
 - Supported corporate IT environments serving 250+ users.
 - Hands-on production work with routers, switches and servers, including configuration, maintenance, upgrades and remote troubleshooting.
-- Worked across enterprise and ISP connectivity, WAN, routing, switching, VPNs, GRE tunnels and DC/DR connectivity.
-- Experience with Windows Server, Ubuntu, RHEL 9, CentOS 8, VMware and infrastructure monitoring.
+- Experience across enterprise and ISP connectivity, WAN, routing, switching, VPNs, GRE tunnels and DC/DR connectivity.
+- Worked with Windows Server, Ubuntu, RHEL 9, CentOS 8, VMware and infrastructure monitoring.
 - Involved in incident follow-up, change coordination, vendor communication and service verification.
 
-## Selected work
+## Selected Work
 
-For a closer look, start with the [network case studies](https://github.com/thnayem/network-engineering-portfolio/tree/main/case-studies), [server operations notes](https://github.com/thnayem/system-server-virtualization-portfolio/tree/main/case-studies), the [IT Leadership & Operations Playbook](https://github.com/thnayem/enterprise-it-operations-portfolio/blob/main/management/leadership-and-operations-playbook.md) or the [IT Asset & Service Management Workbook Guide](https://github.com/thnayem/enterprise-it-operations-portfolio/blob/main/management/templates/README.md).
+Start with the [network case studies](https://github.com/thnayem/network-engineering-portfolio/tree/main/case-studies), [server operations notes](https://github.com/thnayem/system-server-virtualization-portfolio/tree/main/case-studies), the [IT Leadership & Operations Playbook](https://github.com/thnayem/enterprise-it-operations-portfolio/blob/main/management/leadership-and-operations-playbook.md) or the [IT Asset & Service Management Workbook Guide](https://github.com/thnayem/enterprise-it-operations-portfolio/blob/main/management/templates/README.md).
 
-## How I approach the work
+## How I Approach the Work
 
 I start by understanding the impact, checking evidence and narrowing down the cause before making changes. For planned work, I want a baseline, a suitable maintenance window, a rollback option and clear verification. I keep people informed, document useful findings and take responsibility when something goes wrong. More detail is in my [operating principles](OPERATING-PRINCIPLES.md).
 
-## What I am learning now
+## Current Learning
 
 - FortiGate firewall administration
 - ITIL and IT service management
@@ -74,14 +72,10 @@ City University · 2020
 
 ## Certifications
 
-- **ISO/IEC 27001 Information Security Associate™**  
-  SkillFront · Issued February 2026  
-  Credential ID: 09116602311461
+- **ISO/IEC 27001 Information Security Associate™** — SkillFront · February 2026
+- **CCEP (Certificate of Cybersecurity Educator Professional)** — Red Team Leaders · November 2025
 
-- **CCEP (Certificate of Cybersecurity Educator Professional)**  
-  Red Team Leaders · Issued November 2025
-
-## Training and professional development
+## Training and Professional Development
 
 - CCNA / CCNP Routing & Switching training
 - MTCNA / MTCRE training
@@ -91,15 +85,11 @@ City University · 2020
 
 I list training separately from certifications because completing a course and earning a certification are not the same thing.
 
-## A note about this portfolio
+## Security and Responsible Publication
 
-I cannot put my workplace on GitHub. Company configurations, customer details, device backups and internal network information need to stay private. This profile is not a mirror of my production environment. It is a place where I share selected notes, lab work, troubleshooting examples and things I have learned along the way.
+Company configurations, customer details, device backups, credentials and internal network information need to stay private. This profile is not a mirror of a production environment. It contains selected notes, lab work, troubleshooting examples and learning material.
 
-Some pages describe production work at a high level; others are sanitized references, lab exercises or study notes. The material reflects a mix of practical experience, technical learning, implementation scenarios and troubleshooting challenges accumulated over the years.
-
-These repositories represent only a small part of what I have learned and worked on since 2020. There is much more experience and technical knowledge that I have not yet documented here.
-
-I believe in learning through hands-on work, taking responsibility for my decisions, acknowledging mistakes and continuously improving. I keep people informed, work to resolve issues and document useful findings. I share these materials to document my journey, exchange knowledge and contribute to the IT infrastructure community.
+The repositories include a Gitleaks workflow that checks the full Git history on pushes, pull requests, manual runs and a weekly schedule. A clean scan is a useful check, not a guarantee that every sensitive item has been identified. Any exposed credential must be revoked or rotated; removing it from the latest file alone does not remove it from Git history.
 
 ## Authorship
 
