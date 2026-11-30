@@ -12,13 +12,38 @@ A concise overview of my experience in enterprise IT infrastructure, network and
 
 I have worked in network and system administration since March 2020, supporting enterprise and ISP environments. My work includes live network and server operations, remote troubleshooting, maintenance, upgrades and day-to-day IT services. This profile brings together selected notes, lab work and sanitized examples from that experience.
 
-## My repositories
+## Featured Projects
 
-| Repository | What you will find |
-|---|---|
-| [Network Engineering](https://github.com/thnayem/network-engineering-portfolio) | Routing, switching, ISP/WAN, BGP, OSPF, GRE, VPN, connectivity and troubleshooting |
-| [System & Server Virtualization](https://github.com/thnayem/system-server-virtualization-portfolio) | Windows Server, Linux, RHEL, CentOS, VMware, storage, backup and administration scripts |
-| [Enterprise IT Operations](https://github.com/thnayem/enterprise-it-operations-portfolio) | Monitoring, telephony, CCTV, fiber, ERP support and IT service operations |
+A selection of practical work and documentation covering enterprise networking, IT operations and server administration.
+
+### 1. Network Engineering Portfolio
+**Enterprise Networking | Routing & Switching | WAN | Troubleshooting**
+
+Practical references and case studies covering BGP, OSPF, VLANs, VPNs, GRE tunnels, multi-site connectivity and network troubleshooting.
+
+- [Explore Network Case Studies](https://github.com/thnayem/network-engineering-portfolio/tree/main/case-studies)
+- [Explore Network Architecture](https://github.com/thnayem/network-engineering-portfolio/tree/main/network-architecture)
+- [Explore the Repository](https://github.com/thnayem/network-engineering-portfolio)
+
+### 2. Enterprise IT Operations Portfolio
+**IT Operations | Service Management | Team Coordination**
+
+Documentation and operational references covering incident handling, service coordination, monitoring, telephony, CCTV, vendor management and IT team operations.
+
+- [IT Leadership & Operations Playbook](https://github.com/thnayem/enterprise-it-operations-portfolio/blob/main/management/leadership-and-operations-playbook.md)
+- [Explore Management & Operations](https://github.com/thnayem/enterprise-it-operations-portfolio/tree/main/management)
+- [Explore the Repository](https://github.com/thnayem/enterprise-it-operations-portfolio)
+
+### 3. System & Server Virtualization Portfolio
+**Windows Server | Linux | VMware | Backup & Recovery**
+
+Technical notes, administration scripts and case studies covering Windows Server, Linux, VMware virtualization, storage, maintenance and infrastructure operations.
+
+- [Explore Server Operations Case Studies](https://github.com/thnayem/system-server-virtualization-portfolio/tree/main/case-studies)
+- [Explore Windows Server](https://github.com/thnayem/system-server-virtualization-portfolio/tree/main/windows-server)
+- [Explore the Repository](https://github.com/thnayem/system-server-virtualization-portfolio)
+
+These repositories contain a combination of practical experience, sanitized references, independent lab work and reusable documentation. Each example should be read according to its stated scope and validation status.
 
 ## Technologies and areas
 
