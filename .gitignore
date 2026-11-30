@@ -1,0 +1,41 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*_credentials.*
+*credentials*
+*password*
+*secret*
+*token*
+
+# Backups, exports and local data
+*.bak
+*.backup
+*.old
+*.orig
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.tmp
+*.swp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
