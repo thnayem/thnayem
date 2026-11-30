@@ -22,7 +22,9 @@ I have worked in network and system administration since March 2020, supporting 
 | [Network Engineering](https://github.com/thnayem/network-engineering-portfolio) | Routing, switching, ISP/WAN, BGP, OSPF, GRE, VPN, connectivity and troubleshooting |
 | [System & Server Virtualization](https://github.com/thnayem/system-server-virtualization-portfolio) | Windows Server, Linux, RHEL, CentOS, VMware, storage, backup and administration scripts |
 | [Enterprise IT Operations](https://github.com/thnayem/enterprise-it-operations-portfolio) | Monitoring, telephony, CCTV, fiber, ERP support and IT service operations |
-| [Web Design, Development & Deployment](https://github.com/thnayem/app-web-design-development-deployment-portfolio) | Website design, frontend development, deployment documentation and the Cocola Motor Works project case study |
+| [Application & Web Projects (Personal Interest)](https://github.com/thnayem/app-web-design-development-deployment-portfolio) | Small application and website projects that I explore as a hobby in my spare time, not as my core professional expertise |
+
+**About my application and web projects:** My professional focus is network and system administration, IT infrastructure and operations. I work on application and web development separately as a personal interest and hobby. These projects are shared to document curiosity, experimentation and learning, not to present application or web development as my professional specialization.
 
 ## Technologies and areas
 
