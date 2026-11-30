@@ -5,7 +5,7 @@
 [LinkedIn](https://www.linkedin.com/in/thnayem/) · [GitHub](https://github.com/thnayem)
 
 > **Portfolio publication note**
-
+>
 > I started using GitHub recently to organize and publicly showcase selected parts of work and technical learning accumulated over several years. Some repositories, files and commits may therefore appear close together as I bring the documentation into one place. GitHub publication dates show when material was documented or shared, not necessarily when the underlying work took place. Examples are selectively written, reviewed and sanitized for public sharing; they are not a complete production environment or a claim that every example was newly implemented at publication time.
 
 ## Professional Resume
