@@ -15,6 +15,20 @@ A concise overview of my experience in enterprise IT infrastructure, network and
 
 I have worked in network and system administration since March 2020, supporting enterprise and ISP environments. My work includes live network and server operations, remote troubleshooting, maintenance, upgrades and day-to-day IT services. This profile brings together selected notes, lab work and sanitized examples from that experience.
 
+## Featured Project — Web Design, Development & Deployment
+
+**[Cocola Motor Works — Website Delivery Portfolio](https://github.com/thnayem/cocola-motor-works)**
+
+A client-approved static landing-page project documenting the practical website delivery lifecycle, from frontend implementation through Apache/cPanel deployment guidance, responsive testing, release validation, rollback and maintenance.
+
+- **Frontend:** HTML5 and custom CSS3
+- **Design:** Responsive layout, typography, brand styling and video banner
+- **Deployment:** Apache / cPanel-compatible static hosting
+- **Documentation:** Project case study, launch checklist, testing and maintenance guides
+- **Scope:** Static website; no CMS, backend, database or CI/CD pipeline is claimed
+
+[Read the project case study](https://github.com/thnayem/cocola-motor-works/blob/main/projects/cocola-motor-works/README.md) · [View implementation](https://github.com/thnayem/cocola-motor-works/blob/main/index.html) · [Deployment guide](https://github.com/thnayem/cocola-motor-works/blob/main/documentation/deployment-guide.md)
+
 ## My repositories
 
 | Repository | What you will find |
