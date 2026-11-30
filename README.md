@@ -49,7 +49,7 @@ I have worked in network and system administration since March 2020, supporting 
 
 ## Selected work
 
-For a closer look, start with the [network case studies](https://github.com/thnayem/network-engineering-portfolio/tree/main/case-studies), [server operations notes](https://github.com/thnayem/system-server-virtualization-portfolio/tree/main/case-studies) or the [IT Leadership & Operations Playbook](https://github.com/thnayem/enterprise-it-operations-portfolio/blob/main/management/leadership-and-operations-playbook.md).
+For a closer look, start with the [network case studies](https://github.com/thnayem/network-engineering-portfolio/tree/main/case-studies), [server operations notes](https://github.com/thnayem/system-server-virtualization-portfolio/tree/main/case-studies), the [IT Leadership & Operations Playbook](https://github.com/thnayem/enterprise-it-operations-portfolio/blob/main/management/leadership-and-operations-playbook.md) or the [IT Asset & Service Management Workbook Guide](https://github.com/thnayem/enterprise-it-operations-portfolio/blob/main/management/templates/README.md).
 
 ## How I approach the work
 
