@@ -6,6 +6,22 @@ Scan this QR code to save my contact details and access my portfolio, LinkedIn, 
 
 <p align="center">
   <a href="https://thnayem.github.io/">
+    <img src="https://quickchart.io/qr?size=480&margin=3&ecLevel=H&centerImageUrl=https%3A%2F%2Fthnayem.github.io%2Fassets%2FMd.%2520Tanvir%2520Hossain%2520Image.png&centerImageSizeRatio=0.22&text=BEGIN%3AVCARD%0AVERSION%3A3.0%0AN%3AHossain%3BMd.%20Tanvir%3B%3B%3B%0AFN%3AMd.%20Tanvir%20Hossain%0ATEL%3BTYPE%3DCELL%2CVOICE%3A%2B8801677963499%0AEMAIL%3BTYPE%3DINTERNET%3Athnayem%40gmail.com%0AURL%3Ahttps%3A%2F%2Fthnayem.github.io%0AURL%3Ahttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fthnayem%2F%0AURL%3Ahttps%3A%2F%2Fgithub.com%2Fthnayem%0AURL%3Ahttps%3A%2F%2Fwa.me%2Fmthnayem%0AEND%3AVCARD" alt="Contact QR code with profile photo" width="280">
+  </a>
+  <br>
+  <sub>Scan to save my contact. Visit my <a href="https://thnayem.github.io/">portfolio</a>.</sub>
+</p>
+
+---
+
+## SAVE MY CONTACT
+
+### One scan. All my professional links.
+
+Scan this QR code to save my contact details and access my portfolio, LinkedIn, GitHub and WhatsApp. No need to type everything manually. 🙂
+
+<p align="center">
+  <a href="https://thnayem.github.io/">
     <img src="https://api.qrserver.com/v1/create-qr-code/?size=480x480&format=png&ecc=H&qzone=4&data=BEGIN%3AVCARD%0AVERSION%3A3.0%0AN%3AHossain%3BMd.%20Tanvir%3B%3B%3B%0AFN%3AMd.%20Tanvir%20Hossain%0ATEL%3BTYPE%3DCELL%2CVOICE%3A%2B8801677963499%0AEMAIL%3BTYPE%3DINTERNET%3Athnayem%40gmail.com%0AURL%3Ahttps%3A%2F%2Fthnayem.github.io%0AURL%3Ahttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fthnayem%2F%0AURL%3Ahttps%3A%2F%2Fgithub.com%2Fthnayem%0AURL%3Ahttps%3A%2F%2Fwa.me%2Fmthnayem%0AEND%3AVCARD" alt="Scan to save Md. Tanvir Hossain's contact details" width="260">
   </a>
   <br>
