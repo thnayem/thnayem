@@ -1,10 +1,12 @@
 
 
-# Md. Tanvir Hossain
+# Tanvir Nayem (Md. Tanvir Hossain)
 
-**Network & System Administrator | Enterprise IT Infrastructure & Operations Lead**
+**IT Infrastructure & Operations Professional | Network & Systems Administration | Enterprise IT & ISP Environments**
 
-[LinkedIn](https://www.linkedin.com/in/thnayem/) · [GitHub](https://github.com/thnayem)
+I am Md. Tanvir Hossain, also known as Tanvir Nayem (GitHub: `thnayem`), an IT infrastructure and network operations professional based in Dhaka, Bangladesh. I have 6+ years of experience across enterprise IT and ISP environments, with a focus on network administration, systems administration, infrastructure reliability and day-to-day IT operations.
+
+**Professional links:** [Portfolio](https://thnayem.github.io/) · [LinkedIn](https://www.linkedin.com/in/thnayem/) · [GitHub](https://github.com/thnayem) · [Email](mailto:thnayem@gmail.com)
 
 > **Portfolio publication note**
 >
