@@ -2,7 +2,7 @@
 
 # Tanvir Nayem (Md. Tanvir Hossain)
 
-**IT Infrastructure & Operations | Network & Systems Administration | ITSM | Budget & Vendor Coordination**
+**IT INFRASTRUCTURE & OPERATIONS | ITSM | VENDOR & BUDGET COORDINATION | TECHNICAL TEAM LEADERSHIP**
 
 I am Md. Tanvir Hossain, also known as Tanvir Nayem (GitHub: `thnayem`), an IT Infrastructure and Operations professional based in Bangladesh with 6+ years of experience across corporate IT and ISP environments. My work spans network and systems administration, IT service delivery, incident and problem resolution, change coordination, asset and configuration documentation, budgeting support, vendor coordination and infrastructure reliability.
 
@@ -16,7 +16,7 @@ I am Md. Tanvir Hossain, also known as Tanvir Nayem (GitHub: `thnayem`), an IT I
 
 [View / Download CV (PDF)](https://github.com/thnayem/thnayem/raw/refs/heads/main/Md_Tanvir_Hossain_CV.pdf)
 
-My experience covers enterprise IT infrastructure, network and systems administration, virtualization, IT service operations and ISP-scale networking. I have worked in network and system administration since March 2020, supporting live operations, remote troubleshooting, maintenance, upgrades, service restoration and day-to-day IT services.
+My experience covers IT infrastructure and operations, IT service management, vendor and procurement coordination, IT budget planning support, technical resource coordination, network and systems administration, virtualization and ISP-scale networking. I have worked in network and system administration since March 2020, supporting live operations, remote troubleshooting, maintenance, upgrades, service restoration and day-to-day IT services.
 
 ## Portfolio
 
