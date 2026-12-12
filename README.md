@@ -32,3 +32,19 @@ For professional background and career information, visit the [Professional Port
 - Review and test examples in a suitable environment before using them in production.
 
 The repositories are selected technical references, not mirrors of any employer's production environment.
+
+## Portfolio publication note
+
+I started using GitHub recently to organize and publicly showcase selected parts of work and technical learning accumulated over several years. Some repositories, files and commits may therefore appear close together as I bring the documentation into one place. GitHub publication dates show when material was documented or shared, not necessarily when the underlying work took place. Examples are selectively written, reviewed and sanitized for public sharing; they are not a complete production environment or a claim that every example was newly implemented at publication time.
+
+## Authorship and AI assistance
+
+The technical work, decisions, troubleshooting, lab activity and production experience described in this account are my own. I sometimes use AI as a writing and productivity aid to edit wording, organize documentation and prepare formal templates or disclaimers. AI does not replace my hands-on work, technical skills or professional judgement. I review what I publish and take responsibility for it.
+
+## A principle I try to follow
+
+Reliable IT depends on more than technology. It takes sound engineering, clear ownership, calm communication and people who are willing to learn from one another. I want my work and documentation to reflect that.
+
+---
+
+Thanks for taking the time to look through my work.
