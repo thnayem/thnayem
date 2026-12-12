@@ -1,6 +1,8 @@
-# Tanvir Nayem
+# Md. Tanvir Hossain (Tanvir Nayem)
 
-**IT Infrastructure & Operations | Network Engineering | Systems Administration**
+**IT Infrastructure & Operations | Enterprise Networking | Systems Administration | ITSM**
+
+*Practical Engineering | Real-World Infrastructure | Technical Documentation*
 
 This GitHub account is a technical documentation workspace. It contains selected engineering references, sanitized operational examples, troubleshooting notes, configuration studies, scripts and independent labs across enterprise IT and ISP technologies.
 
