@@ -2,9 +2,9 @@
 
 # Tanvir Nayem (Md. Tanvir Hossain)
 
-**IT Infrastructure & Operations Professional | Network & Systems Administration | Enterprise IT & ISP Environments**
+**IT Infrastructure & Operations | Network & Systems Administration | ITSM | Budget & Vendor Coordination**
 
-I am Md. Tanvir Hossain, also known as Tanvir Nayem (GitHub: `thnayem`), an IT infrastructure and network operations professional based in Dhaka, Bangladesh. I have 6+ years of experience across enterprise IT and ISP environments, with a focus on network administration, systems administration, infrastructure reliability and day-to-day IT operations.
+I am Md. Tanvir Hossain, also known as Tanvir Nayem (GitHub: `thnayem`), an IT Infrastructure and Operations professional based in Bangladesh with 6+ years of experience across corporate IT and ISP environments. My work spans network and systems administration, IT service delivery, incident and problem resolution, change coordination, asset and configuration documentation, budgeting support, vendor coordination and infrastructure reliability.
 
 **Professional links:** [Portfolio](https://thnayem.github.io/) · [LinkedIn](https://www.linkedin.com/in/thnayem/) · [GitHub](https://github.com/thnayem) · [Email](mailto:thnayem@gmail.com)
 
@@ -16,7 +16,7 @@ I am Md. Tanvir Hossain, also known as Tanvir Nayem (GitHub: `thnayem`), an IT i
 
 [View / Download CV (PDF)](https://github.com/thnayem/thnayem/raw/refs/heads/main/Md_Tanvir_Hossain_CV.pdf)
 
-My experience covers enterprise IT infrastructure, network and systems administration, virtualization, security and IT operations. I have worked in network and system administration since March 2020, supporting enterprise and ISP environments through live operations, remote troubleshooting, maintenance, upgrades and day-to-day IT services.
+My experience covers enterprise IT infrastructure, network and systems administration, virtualization, IT service operations and ISP-scale networking. I have worked in network and system administration since March 2020, supporting live operations, remote troubleshooting, maintenance, upgrades, service restoration and day-to-day IT services.
 
 ## Portfolio
 
@@ -24,7 +24,7 @@ My experience covers enterprise IT infrastructure, network and systems administr
 |---|---|
 | [Network Engineering](https://github.com/thnayem/network-engineering-portfolio) | Enterprise and ISP networking, routing, switching, BGP, OSPF, GRE, VPN, WAN connectivity and troubleshooting |
 | [System & Server Virtualization](https://github.com/thnayem/system-server-virtualization-portfolio) | Windows Server, Linux, VMware, storage, backup, virtualization and administration scripts |
-| [Enterprise IT Operations](https://github.com/thnayem/enterprise-it-operations-portfolio) | Monitoring, telephony, CCTV, fiber, ERP support, IT assets, service management and operational coordination |
+| [Enterprise IT Operations](https://github.com/thnayem/enterprise-it-operations-portfolio) | ITSM references, incident/change coordination, asset and configuration records, budgeting support, procurement, monitoring and operational coordination |
 | [Application & Web Projects (Personal Interest)](https://github.com/thnayem/app-web-design-development-deployment-portfolio) | Small application and website projects explored as a hobby in my spare time, not my core professional specialization |
 
 My professional focus is network and system administration, IT infrastructure and operations. Application and web development are personal-interest projects that I use to explore ideas and document learning; they are not presented as my professional specialization.
@@ -41,13 +41,18 @@ My professional focus is network and system administration, IT infrastructure an
 | Virtualization | VMware ESXi and virtual machine operations |
 | Monitoring | LibreNMS, Cacti and infrastructure monitoring |
 | Enterprise IT | IP telephony, CCTV/NVR, fiber, ERP, endpoint and hardware support |
-| Operations | Incident handling, maintenance, change planning, backup, rollback, verification and runbooks |
+| IT service management | Incident, Problem and Change Management, service requests, asset inventory, configuration records and service improvement |
+| IT operations | Maintenance, backup, rollback, verification, runbooks, operational reporting and business continuity |
+| Budget and vendor coordination | Budget planning support, expenditure monitoring, cost optimisation, procurement planning, vendor evaluation and service follow-up |
 | Coordination | Task planning, team coordination, vendor follow-up, SLA tracking and service updates |
 
 ## Experience Highlights
 
 - 6+ years in network and system administration, infrastructure support and IT operations.
-- Supported corporate IT environments serving 250+ users.
+- Currently support corporate IT operations serving 250+ users.
+- Earlier ISP operations involved up to 100+ Gbps of managed traffic, 47+ bandwidth resellers, 15K+ home users and 100+ corporate clients; commercial and client-specific details are withheld under NDA.
+- Contributed to IT budget planning, expenditure monitoring, procurement coordination and vendor follow-up.
+- Applied incident handling, recurring-issue investigation, change coordination, asset tracking and configuration documentation in infrastructure operations.
 - Hands-on production work with routers, switches and servers, including configuration, maintenance, upgrades and remote troubleshooting.
 - Experience across enterprise and ISP connectivity, WAN, routing, switching, VPNs, GRE tunnels and DC/DR connectivity.
 - Worked with Windows Server, Ubuntu, RHEL 9, CentOS 8, VMware and infrastructure monitoring.
