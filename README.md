@@ -4,7 +4,7 @@
 
 **IT INFRASTRUCTURE & OPERATIONS | ITSM | VENDOR & BUDGET COORDINATION | TECHNICAL TEAM LEADERSHIP**
 
-I am Md. Tanvir Hossain, also known as Tanvir Nayem (GitHub: `thnayem`), an IT Infrastructure and Operations professional based in Bangladesh with 6+ years of experience across corporate IT and ISP environments. My work spans network and systems administration, IT service delivery, incident and problem resolution, change coordination, asset and configuration documentation, budgeting support, vendor coordination and infrastructure reliability.
+I am Md. Tanvir Hossain, also known as Tanvir Nayem (GitHub: `thnayem`), an IT Infrastructure and Operations professional based in Bangladesh with 6+ years of experience across corporate IT and ISP environments. My work spans multi-site IT infrastructure and ISP operations, multi-vendor network and systems administration, remote troubleshooting and service delivery, incident and problem resolution, change coordination, asset and configuration documentation, IT budget planning support, vendor and procurement coordination and infrastructure reliability. I have worked at Cocola Food Products Ltd., City Link Communication and SoftifyBD Ltd., alongside freelance assignments across ISP, corporate, education, government and project-office environments.
 
 **Professional links:** [Portfolio](https://thnayem.github.io/) · [LinkedIn](https://www.linkedin.com/in/thnayem/) · [GitHub](https://github.com/thnayem) · [Email](mailto:thnayem@gmail.com)
 
@@ -53,7 +53,9 @@ My professional focus is network and system administration, IT infrastructure an
 - Earlier ISP operations involved up to 100+ Gbps of managed traffic, 47+ bandwidth resellers, 15K+ home users and 100+ corporate clients; commercial and client-specific details are withheld under NDA.
 - Contributed to IT budget planning, expenditure monitoring, procurement coordination and vendor follow-up.
 - Applied incident handling, recurring-issue investigation, change coordination, asset tracking and configuration documentation in infrastructure operations.
-- Hands-on production work with routers, switches and servers, including configuration, maintenance, upgrades and remote troubleshooting.
+- Multi-vendor experience across Cisco, Juniper, Huawei, Nexus and Arista, with multi-site infrastructure support, remote troubleshooting, maintenance, upgrades and service restoration.
+- Professional experience at Cocola Food Products Ltd. (Jan 2025–Present), freelance/self-employed assignments (May–Dec 2024), City Link Communication (May 2021–Mar 2024) and SoftifyBD Ltd. (Mar–Dec 2020).
+- Supported content-delivery and caching infrastructure across three locations at SoftifyBD Ltd.; GGC and FNA were handled as separate platforms.
 - Experience across enterprise and ISP connectivity, WAN, routing, switching, VPNs, GRE tunnels and DC/DR connectivity.
 - Worked with Windows Server, Ubuntu, RHEL 9, CentOS 8, VMware and infrastructure monitoring.
 - Involved in incident follow-up, change coordination, vendor communication and service verification.
