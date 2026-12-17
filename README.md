@@ -8,13 +8,27 @@ This GitHub account is a technical documentation workspace. It contains selected
 
 For professional background and career information, visit the [Professional Portfolio Website](https://thnayem.github.io/).
 
+## Featured technical work
+
+### Security Monitoring & SIEM | Wazuh
+
+A focused documentation track covering centralized security monitoring and log collection across enterprise IT environments.
+
+- **Hands-on foundation:** Wazuh installation, agent deployment and basic Windows/Linux endpoint monitoring.
+- **Extended documentation scope:** Syslog-based network-device log collection, including MikroTik routers and managed switches, plus log-source planning for ERP, mail, database, web, backup and virtualization servers.
+- **Technical focus:** Agent onboarding, centralized event visibility, log-source integration concepts, validation and troubleshooting.
+
+[Explore the Wazuh documentation](https://github.com/thnayem/enterprise-it-operations-portfolio/tree/main/security-monitoring/wazuh)
+
+*The documentation distinguishes previously completed foundational work from extended integration references and lab/planning material. It does not imply that every listed infrastructure source has been deployed in a production environment.*
+
 ## Technical repositories
 
 | Repository | Documentation scope |
 |---|---|
 | [Network Engineering](https://github.com/thnayem/network-engineering-portfolio) | Multi-vendor routing and switching, BGP, OSPF, VLAN, VRF, PBR, VPN, WAN, multi-site connectivity and troubleshooting |
 | [System & Server Administration](https://github.com/thnayem/system-server-virtualization-portfolio) | Windows Server, Linux, VMware, virtualization, storage, backup, maintenance and administration scripts |
-| [Enterprise IT Operations](https://github.com/thnayem/enterprise-it-operations-portfolio) | IT operations runbooks, incident/problem/change references, asset and configuration records, monitoring, vendor/procurement workflows and reusable templates |
+| [Enterprise IT Operations](https://github.com/thnayem/enterprise-it-operations-portfolio) | IT operations runbooks, incident/problem/change references, asset and configuration records, security monitoring, operational workflows and reusable templates |
 | [Web Projects & Deployment](https://github.com/thnayem/app-web-design-development-deployment-portfolio) | Selected personal web projects, hosting, DNS, deployment and live-server documentation |
 
 ## Technical areas
@@ -23,6 +37,7 @@ For professional background and career information, visit the [Professional Port
 - **Routing and connectivity:** BGP, OSPF, VRF, PBR, VLAN, GRE, IPsec and QoS
 - **Systems:** Windows Server, Ubuntu, RHEL and CentOS
 - **Virtualization:** VMware ESXi and virtual machine operations
+- **Security monitoring:** Wazuh SIEM fundamentals, endpoint agents, Windows/Linux event monitoring and centralized log collection concepts
 - **Operations:** Monitoring, incident investigation, change coordination, backup, recovery and technical documentation
 
 ## Documentation standards
