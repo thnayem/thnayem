@@ -1,10 +1,10 @@
-# Md. Tanvir Hossain (Tanvir Nayem)
+# Md. Tanvir Hossain (`@thnayem`)
 
 **IT Infrastructure & Operations | Enterprise Networking | Systems Administration | ITSM**
 
 *Practical Engineering | Real-World Infrastructure | Technical Documentation*
 
-This GitHub account is a technical documentation workspace. It contains selected engineering references, sanitized operational examples, troubleshooting notes, configuration studies, scripts and independent labs across enterprise IT and ISP technologies.
+I am **Md. Tanvir Hossain (`@thnayem`)**, an IT Infrastructure & Operations professional based in Bangladesh. This GitHub account is my technical documentation workspace, containing selected engineering references, sanitized operational examples, troubleshooting notes, configuration studies, scripts and independent labs across enterprise IT and ISP technologies.
 
 For professional background and career information, visit the [Professional Portfolio Website](https://thnayem.github.io/).
 
