@@ -41,7 +41,8 @@ jobs:
             --no-verification \
             --no-update \
             --json \
-            --fail > "$report" 2> "$errors"
+            --fail \
+            --fail-on-scan-errors > "$report" 2> "$errors"
           scan_status=$?
 
           # Never print raw credential material or the complete scanner output.
@@ -63,4 +64,4 @@ jobs:
             exit "$scan_status"
           fi
 
-          echo "TruffleHog scan completed: no potential secrets detected.";
+          echo "TruffleHog scan completed: no potential secrets detected."
