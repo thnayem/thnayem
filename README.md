@@ -51,3 +51,13 @@ Reliable IT depends on more than technology. It takes sound engineering, clear o
 ---
 
 Thanks for taking the time to look through my work.
+
+
+## Licensing
+
+This profile repository uses separate licenses by content type:
+
+- **MIT License** ([LICENSE](./LICENSE)): applies to any original software code or scripts authored by Md. Tanvir Hossain in this repository.
+- **CC BY 4.0** ([LICENSE-CC-BY-4.0](./LICENSE-CC-BY-4.0)): applies to original profile text, written explanations, documentation, and diagrams authored by Md. Tanvir Hossain. Reuse requires appropriate attribution and an indication of changes.
+
+Copyright © 2026 Md. Tanvir Hossain. Third-party materials, images, trademarks, and content whose rights belong to others are excluded and remain subject to their respective terms. The licenses apply only to original material that I am authorized to license.
